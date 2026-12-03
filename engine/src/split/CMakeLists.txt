@@ -78,6 +78,11 @@ if(STRATA_SPLIT_SM75_COMPUTE AND (_fnx_hip OR NOT CMAKE_SYSTEM_NAME STREQUAL "Li
   message(FATAL_ERROR "STRATA_SPLIT_SM75_COMPUTE requires Linux CUDA SM75 and two cards")
 endif()
 
+option(STRATA_SPLIT_SM75_MEMORY "Build the opt-in two-card SM75 memory paths" OFF)
+if(STRATA_SPLIT_SM75_MEMORY AND (_fnx_hip OR NOT CMAKE_SYSTEM_NAME STREQUAL "Linux" OR NOT STRATA_SPLIT_ARCH STREQUAL "75" OR NOT STRATA_SPLIT_CARDS STREQUAL "2"))
+  message(FATAL_ERROR "STRATA_SPLIT_SM75_MEMORY requires Linux CUDA SM75 and two cards")
+endif()
+
 set(_sp ${CMAKE_CURRENT_SOURCE_DIR})
 set(_sp_engine
     ${_sp}/src/gguf.cpp ${_sp}/src/model.cpp ${_sp}/src/store.cpp ${_sp}/src/moe_mma.cu ${_sp}/src/engine.cu
@@ -153,6 +158,11 @@ foreach(_n ${STRATA_SPLIT_CARDS})
     target_sources(${_t} PRIVATE ${_sp}/src/cuda/attn_warps_sm75.cu ${_sp}/src/cuda/moe_down_sm75.cu ${_sp}/src/cuda/moe_gu_sm75.cu)
     target_compile_definitions(${_t} PRIVATE FNX_SM75_COMPUTE=1)
     target_link_libraries(${_t} PRIVATE strata_quant)
+  endif()
+
+  if(STRATA_SPLIT_SM75_MEMORY)
+    target_compile_definitions(${_t} PRIVATE FNX_SM75_MEMORY=1)
+    target_link_libraries(${_t} PRIVATE strata_kernels)
   endif()
   if(_sp_df2)
     target_compile_definitions(${_t} PRIVATE FNX_DF2=1)
@@ -246,6 +256,15 @@ if(STRATA_BUILD_TESTS)
     set_target_properties(split_sm75_hc_test PROPERTIES CUDA_ARCHITECTURES "75-real" CUDA_STANDARD 17)
     add_test(NAME split_sm75_hc COMMAND split_sm75_hc_test)
     set_tests_properties(split_sm75_hc PROPERTIES SKIP_RETURN_CODE 77 TIMEOUT 120)
+  endif()
+
+  if(STRATA_SPLIT_SM75_MEMORY)
+    add_executable(split_reclaim_experts_test ${_sp}/tools/reclaim_experts_test.cu)
+    target_include_directories(split_reclaim_experts_test PRIVATE ${_sp}/src)
+    target_compile_definitions(split_reclaim_experts_test PRIVATE FNX_NCARD=2 FNX_27B=0 FNX_SM75_MEMORY=1)
+    set_target_properties(split_reclaim_experts_test PROPERTIES CUDA_ARCHITECTURES "75-real" CUDA_STANDARD 17)
+    add_test(NAME split_reclaim_experts COMMAND split_reclaim_experts_test)
+    set_tests_properties(split_reclaim_experts PROPERTIES SKIP_RETURN_CODE 77 TIMEOUT 60)
   endif()
   # the weight tiles of the prompt kernel run on a GPU against the file (tests/split/tile_check.py reads its output); not a ctest
   if(NOT _fnx_hip)
