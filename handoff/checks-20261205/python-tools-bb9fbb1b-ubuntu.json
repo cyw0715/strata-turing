@@ -1,0 +1,26 @@
+[
+  {
+    "step": "py-tools",
+    "status": "passed",
+    "passed": 1974,
+    "failed": 0,
+    "skipped": 19,
+    "seconds": 335.5,
+    "reason": "",
+    "failures": [],
+    "skips": {
+      "('/tmp/strata-bb9fbb1b/terminal/tools/test_nvfp4_verify_gguf_ple.py', 21, 'torch and safetensors are not installed here (the checkpoint is b": 1,
+      "torch or safetensors is not installed here (the point of the change)": 1,
+      "the 0.1.40.2 HIP zip is not here": 1,
+      "the vendored converter is not importable here": 2,
+      "could not import 'torch': No module named 'torch'": 2,
+      "set STRATA_LIVE_HF=1 to read real headers from Hugging Face": 1,
+      "the CPUID stub runs on Windows": 1,
+      "Windows process trees": 1,
+      "llama.cpp's ggml-vocab-qwen35.gguf test vectors are not here": 1,
+      "no tokenizer (set STRATA_TOKENIZER or STRATA_GGUF_PY)": 7,
+      "no PE file here": 1
+    },
+    "log": "/results/bb9fbb1b/tools-root/py-tools.log"
+  }
+]

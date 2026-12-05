@@ -1,0 +1,1086 @@
+{
+  "00-dense": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15957.1,
+        "decode_ms": 54978.9,
+        "finish": "length",
+        "accepted": 2663,
+        "offered": 5087,
+        "reused": 0,
+        "wall_seconds": 70.94317852600034,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 50, 1860 MHz, 6800 MHz, 19969 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 44, 1920 MHz, 6800 MHz, 19867 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 63, 1815 MHz, 6800 MHz, 19969 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 56, 1890 MHz, 6800 MHz, 19867 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28391612,
+          "VmRSS": 10957480,
+          "VmSwap": 4841988
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28391612,
+          "VmRSS": 10972768,
+          "VmSwap": 4836596
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "fe66bc4cf62af176df72b00ed007e78aee2b3f52b6e520744996132d8fa10bce",
+        "prefill_tps": 2053.505962862926,
+        "decode_tps": 74.4831198878115,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/tp-dev-20261124/src/engine/src/split/data/expert-routes.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "1",
+      "FNX_PF_DECODE_CACHE_KV": "1",
+      "FNX_TC_DOWN": "1",
+      "FNX_ATTN_WARPS": "1",
+      "FNX_TC_GU": "1",
+      "FNX_DENSE_TUNED": "1",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "00-layer": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "layer",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 16391.7,
+        "decode_ms": 53587.5,
+        "finish": "length",
+        "accepted": 2381,
+        "offered": 3716,
+        "reused": 0,
+        "wall_seconds": 69.99103233299957,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 36, 1350 MHz, 6800 MHz, 21151 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 35, 1350 MHz, 6800 MHz, 21055 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 53, 1845 MHz, 6800 MHz, 21195 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 53, 1905 MHz, 6800 MHz, 21099 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 23438908,
+          "VmRSS": 15999672,
+          "VmSwap": 0
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 23438908,
+          "VmRSS": 16519780,
+          "VmSwap": 0
+        },
+        "mode_flags": {},
+        "log": "00-layer.engine.log",
+        "tokens_sha256": "be802ea456cac4ece921f37ba462a4ed3d27b10625e04dde5668f34472c2c48e",
+        "prefill_tps": 1999.060500131164,
+        "decode_tps": 76.41707487753673,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "STRATA_SM75_PERF": "1"
+    },
+    "native_args": [
+      "--pack",
+      "<test-home>/.local/share/strata/Strata-data/packs/iq3_xxs",
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--ple-gguf",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+      "--expert-profile",
+      "<test-home>/.local/share/strata/terminal/0.1.52/data/expert-profile.bin",
+      "--expert-cache",
+      "auto",
+      "--prefill",
+      "auto",
+      "--spec",
+      "4",
+      "--spec-min-p",
+      "0.5",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--max-context",
+      "65536",
+      "--kv",
+      "int8",
+      "--resident-experts",
+      "--vision",
+      "--layer-split",
+      "auto"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b6f80fc753005e58fd124942695cf481dd63a9bb980443ee659fa5ba7ae7047a",
+      "off": "b6f80fc753005e58fd124942695cf481dd63a9bb980443ee659fa5ba7ae7047a"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "00-memory": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15937.8,
+        "decode_ms": 55543.9,
+        "finish": "length",
+        "accepted": 2522,
+        "offered": 4873,
+        "reused": 0,
+        "wall_seconds": 71.48741786500068,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 49, 1860 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 44, 1920 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 63, 1815 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 57, 1890 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28129368,
+          "VmRSS": 9940816,
+          "VmSwap": 5240600
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28129368,
+          "VmRSS": 9346972,
+          "VmSwap": 5421616
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "d45058175b5ba2432a94a9d2a7f98e3dc90c47c0fa2e5ab0e91ae5a6485ac00c",
+        "prefill_tps": 2055.992671510497,
+        "decode_tps": 73.72546760310313,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/tp-dev-20261124/src/engine/src/split/data/expert-routes.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "1",
+      "FNX_PF_DECODE_CACHE_KV": "1",
+      "FNX_TC_DOWN": "0",
+      "FNX_ATTN_WARPS": "0",
+      "FNX_TC_GU": "0",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "00-placement": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15904.0,
+        "decode_ms": 54828.0,
+        "finish": "length",
+        "accepted": 2663,
+        "offered": 5087,
+        "reused": 0,
+        "wall_seconds": 70.73847466999996,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 50, 1860 MHz, 6800 MHz, 19853 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 44, 1920 MHz, 6800 MHz, 19751 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 63, 1815 MHz, 6800 MHz, 19853 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 56, 1890 MHz, 6800 MHz, 19751 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28528236,
+          "VmRSS": 10912404,
+          "VmSwap": 4671476
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28528236,
+          "VmRSS": 10921148,
+          "VmSwap": 4666280
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "fe66bc4cf62af176df72b00ed007e78aee2b3f52b6e520744996132d8fa10bce",
+        "prefill_tps": 2060.3621730382292,
+        "decode_tps": 74.688115561392,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/pr23-validation/placement-80pc/bytes-0.8.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "1",
+      "FNX_PF_DECODE_CACHE_KV": "1",
+      "FNX_TC_DOWN": "1",
+      "FNX_ATTN_WARPS": "1",
+      "FNX_TC_GU": "1",
+      "FNX_DENSE_TUNED": "1",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "00-reference": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15923.9,
+        "decode_ms": 81943.3,
+        "finish": "length",
+        "accepted": 2522,
+        "offered": 4873,
+        "reused": 0,
+        "wall_seconds": 97.87947302900011,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 47, 1860 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 43, 1920 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 59, 1830 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 53, 1890 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28516464,
+          "VmRSS": 18911796,
+          "VmSwap": 2319528
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28516464,
+          "VmRSS": 17963548,
+          "VmSwap": 2775628
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "d45058175b5ba2432a94a9d2a7f98e3dc90c47c0fa2e5ab0e91ae5a6485ac00c",
+        "prefill_tps": 2057.787351088615,
+        "decode_tps": 49.973579292022656,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/tp-dev-20261124/src/engine/src/split/data/expert-routes.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "0",
+      "FNX_PF_DECODE_CACHE_KV": "0",
+      "FNX_TC_DOWN": "0",
+      "FNX_ATTN_WARPS": "0",
+      "FNX_TC_GU": "0",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "01-dense": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15964.6,
+        "decode_ms": 54845.8,
+        "finish": "length",
+        "accepted": 2663,
+        "offered": 5087,
+        "reused": 0,
+        "wall_seconds": 70.81638305599972,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 50, 1845 MHz, 6800 MHz, 19969 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 45, 1920 MHz, 6800 MHz, 19867 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 63, 1815 MHz, 6800 MHz, 19969 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 56, 1890 MHz, 6800 MHz, 19867 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28438744,
+          "VmRSS": 11585872,
+          "VmSwap": 4938332
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28438744,
+          "VmRSS": 11600752,
+          "VmSwap": 4933236
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "fe66bc4cf62af176df72b00ed007e78aee2b3f52b6e520744996132d8fa10bce",
+        "prefill_tps": 2052.541247510116,
+        "decode_tps": 74.6638758118215,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/tp-dev-20261124/src/engine/src/split/data/expert-routes.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "1",
+      "FNX_PF_DECODE_CACHE_KV": "1",
+      "FNX_TC_DOWN": "1",
+      "FNX_ATTN_WARPS": "1",
+      "FNX_TC_GU": "1",
+      "FNX_DENSE_TUNED": "1",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "01-layer": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "layer",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 16439.1,
+        "decode_ms": 52642.7,
+        "finish": "length",
+        "accepted": 2457,
+        "offered": 3565,
+        "reused": 0,
+        "wall_seconds": 69.08407664199967,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 49, 1350 MHz, 6800 MHz, 21151 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 42, 1350 MHz, 6800 MHz, 21055 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 60, 1830 MHz, 6800 MHz, 21195 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 56, 1890 MHz, 6800 MHz, 21099 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 27493116,
+          "VmRSS": 15940844,
+          "VmSwap": 251808
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 27493116,
+          "VmRSS": 16506112,
+          "VmSwap": 245332
+        },
+        "mode_flags": {},
+        "log": "00-layer.engine.log",
+        "tokens_sha256": "64d1c82c50a5e7094268a8395fe34addaf1445378143eb4e503855634e9b8812",
+        "prefill_tps": 1993.2964700013993,
+        "decode_tps": 77.78856327657967,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "STRATA_SM75_PERF": "1"
+    },
+    "native_args": [
+      "--pack",
+      "<test-home>/.local/share/strata/Strata-data/packs/iq3_xxs",
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--ple-gguf",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+      "--expert-profile",
+      "<test-home>/.local/share/strata/terminal/0.1.52/data/expert-profile.bin",
+      "--expert-cache",
+      "auto",
+      "--prefill",
+      "auto",
+      "--spec",
+      "4",
+      "--spec-min-p",
+      "0.5",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--max-context",
+      "65536",
+      "--kv",
+      "int8",
+      "--resident-experts",
+      "--vision",
+      "--layer-split",
+      "auto"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b6f80fc753005e58fd124942695cf481dd63a9bb980443ee659fa5ba7ae7047a",
+      "off": "b6f80fc753005e58fd124942695cf481dd63a9bb980443ee659fa5ba7ae7047a"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "01-memory": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15998.9,
+        "decode_ms": 55923.1,
+        "finish": "length",
+        "accepted": 2522,
+        "offered": 4873,
+        "reused": 0,
+        "wall_seconds": 71.93049363699993,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 50, 1845 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 45, 1920 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 64, 1815 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 57, 1890 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28649648,
+          "VmRSS": 11997088,
+          "VmSwap": 4916784
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28649648,
+          "VmRSS": 12012420,
+          "VmSwap": 4911640
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "d45058175b5ba2432a94a9d2a7f98e3dc90c47c0fa2e5ab0e91ae5a6485ac00c",
+        "prefill_tps": 2048.1408096806654,
+        "decode_tps": 73.22555437735032,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/tp-dev-20261124/src/engine/src/split/data/expert-routes.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "1",
+      "FNX_PF_DECODE_CACHE_KV": "1",
+      "FNX_TC_DOWN": "0",
+      "FNX_ATTN_WARPS": "0",
+      "FNX_TC_GU": "0",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "01-placement": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15868.2,
+        "decode_ms": 54726.5,
+        "finish": "length",
+        "accepted": 2663,
+        "offered": 5087,
+        "reused": 0,
+        "wall_seconds": 70.60074867200001,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 50, 1845 MHz, 6800 MHz, 19853 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 44, 1920 MHz, 6800 MHz, 19751 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 63, 1815 MHz, 6800 MHz, 19853 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 56, 1875 MHz, 6800 MHz, 19751 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28367044,
+          "VmRSS": 11250712,
+          "VmSwap": 4891952
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28367044,
+          "VmRSS": 11261488,
+          "VmSwap": 4886692
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "fe66bc4cf62af176df72b00ed007e78aee2b3f52b6e520744996132d8fa10bce",
+        "prefill_tps": 2065.01052419304,
+        "decode_tps": 74.82663791764502,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/pr23-validation/placement-80pc/bytes-0.8.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "1",
+      "FNX_PF_DECODE_CACHE_KV": "1",
+      "FNX_TC_DOWN": "1",
+      "FNX_ATTN_WARPS": "1",
+      "FNX_TC_GU": "1",
+      "FNX_DENSE_TUNED": "1",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  },
+  "01-reference": {
+    "passed": true,
+    "purpose": "throughput",
+    "runs": [
+      {
+        "mode": "host",
+        "iteration": 0,
+        "generated": 4096,
+        "prompt_tokens": 32768,
+        "prefill_ms": 15950.6,
+        "decode_ms": 82478.3,
+        "finish": "length",
+        "accepted": 2522,
+        "offered": 4873,
+        "reused": 0,
+        "wall_seconds": 98.43567439300023,
+        "gpu_before": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 50, 1845 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 45, 1920 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "gpu_after": [
+          "0, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 62, 1830 MHz, 6800 MHz, 19987 MiB",
+          "1, NVIDIA GeForce RTX 2080 Ti, 595.112.07, 280.00 W, 55, 1890 MHz, 6800 MHz, 19885 MiB"
+        ],
+        "process_memory_kib_before": {
+          "VmHWM": 28781700,
+          "VmRSS": 7771924,
+          "VmSwap": 4832040
+        },
+        "process_memory_kib_after": {
+          "VmHWM": 28781700,
+          "VmRSS": 6218844,
+          "VmSwap": 5304532
+        },
+        "mode_flags": {
+          "FNX_PEER": "0",
+          "FNX_PF_RCCL": "0",
+          "FNX_PF_PEER": "0",
+          "FNX_PF_RING_SM": "0",
+          "FNX_HC_MMA_CHECK": "0",
+          "FNX_ATTN_MMA_CHECK": "0",
+          "FNX_GU_SUBWARP_CHECK": "0"
+        },
+        "log": "00-host.engine.log",
+        "tokens_sha256": "d45058175b5ba2432a94a9d2a7f98e3dc90c47c0fa2e5ab0e91ae5a6485ac00c",
+        "prefill_tps": 2054.342783343573,
+        "decode_tps": 49.64942293912459,
+        "observed": {
+          "hostring_build": false,
+          "cuda_peer": false,
+          "prompt_nccl": false,
+          "prefill_hc_split": false
+        }
+      }
+    ],
+    "settings": {
+      "FNX_STATIC_EXPERTS": "1",
+      "FNX_EXPERT_RAM_GIB": "20",
+      "FNX_ARENA": "0",
+      "FNX_KV8": "1",
+      "FNX_PLE_DIRECT": "1",
+      "FNX_PF_GDN_CHUNK": "0",
+      "FNX_EXPERT_PROFILE": "<test-home>/strata-opt/tp-dev-20261124/src/engine/src/split/data/expert-routes.bin",
+      "FNX_PF_STAGE_MIB": "512",
+      "FNX_PF_TIMING": "1",
+      "FNX_PF_ROWS": "4096",
+      "FNX_NATIVE_Q2_0": "1",
+      "FNX_PF_PASS": "4",
+      "FNX_PF_DECODE_CACHE": "0",
+      "FNX_PF_DECODE_CACHE_KV": "0",
+      "FNX_TC_DOWN": "0",
+      "FNX_ATTN_WARPS": "0",
+      "FNX_TC_GU": "0",
+      "FNX_PF_HCSPLIT": "0"
+    },
+    "native_args": [
+      "--native",
+      "<test-home>/.local/share/strata/Strata-data/models/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "--mtp",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt",
+      "--draft-vocab",
+      "<test-home>/.local/share/strata/Strata-data/mtp/rt/draft_vocab.bin",
+      "--max-context",
+      "65536",
+      "--spec",
+      "6",
+      "--lookup",
+      "15",
+      "--conversation-cache-mib",
+      "0",
+      "--batch",
+      "1"
+    ],
+    "driver_sha256": "a93d75303e420dc7af8b8c746e743f8f30b8f20a0a73a280f26675f3823cbea0",
+    "prompt_sha256": "95ee038599db56210a309c49bf2c76e211fa67bb7facec142984bb8d06f11ab8",
+    "binary_sha256": {
+      "on": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12",
+      "off": "b9ef8c7b189d309299d70aaeb6bf4a0fbe1140e12154484f721877a0c1b56b12"
+    },
+    "sampling": {
+      "seed": 42,
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "environment": {
+      "CUDA_MODULE_LOADING": "EAGER",
+      "NCCL_COMM_BLOCKING": "0",
+      "STRATA_CONVERT_THREADS": "2"
+    }
+  }
+}

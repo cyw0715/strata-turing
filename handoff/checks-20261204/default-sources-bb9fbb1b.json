@@ -1,0 +1,161 @@
+{
+  "gguf.cpp": {
+    "equal": true,
+    "baseline": "aee5646eaeb0d985d41bc31da590c93d5e1a7ae3f1bc58df3d8431a882489aee",
+    "candidate": "aee5646eaeb0d985d41bc31da590c93d5e1a7ae3f1bc58df3d8431a882489aee"
+  },
+  "model.cpp": {
+    "equal": false,
+    "baseline": "c8899a530f7b889ee7aa714cc55f542fee6a43f5746c46a5709ae828ed2234e9",
+    "candidate": "2a51b7bda286c2d1a1e99bbe5ba90714aa0acad08bbea1d477bf8b83b2d68ae5",
+    "first_difference": [
+      "ble>* arena_score, Store* store, bool host_experts) { ck(cudaSetDevice(c.dev), \"cudaSetDevice\"); Up up{c, store}; auto L = [&](int l, const char* s) -> const Tensor& { return st.t(l, \"blk.\" + std::to_string(l) ",
+      "ble>* arena_score, Store* store, bool host_experts ) { ck(cudaSetDevice(c.dev), \"cudaSetDevice\"); Up up{c, store}; auto L = [&](int l, const char* s) -> const Tensor& { return st.t(l, \"blk.\" + std::to_string(l)"
+    ]
+  },
+  "engine.cu": {
+    "equal": false,
+    "baseline": "c01c68287ee3f8ad9cc817c267cce2f1881f99e957224f431e12128beed5b468",
+    "candidate": "1ecf6c6b6003bd85d424da7e11f3d7d2a2c7a618db0708bf55c1ddb8be381de0",
+    "first_difference": [
+      "n (int) lanes_.size(); } int free_pages() const { return (int) free_pages_.size() + (arena_cap_ - arena_w_); } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return arena_w_; ",
+      "n (int) lanes_.size(); } int free_pages() const { int n = (int) free_pages_.size() + (arena_cap_ - arena_w_); return n; } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return"
+    ]
+  },
+  "engine_common.cu": {
+    "equal": false,
+    "baseline": "c59378ce32cfc8a59c5478d5295f7db1058d66e4a496f18e4e1b0391e6b89691",
+    "candidate": "c986aebe3912112ceae43b771299a955871ce16570277e5ef0be346daaf28932",
+    "first_difference": [
+      "n (int) lanes_.size(); } int free_pages() const { return (int) free_pages_.size() + (arena_cap_ - arena_w_); } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return arena_w_; ",
+      "n (int) lanes_.size(); } int free_pages() const { int n = (int) free_pages_.size() + (arena_cap_ - arena_w_); return n; } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return"
+    ]
+  },
+  "prefill.cu": {
+    "equal": false,
+    "baseline": "98be884046c2741b84bc57b35cff10d2d52537660a59bb6e5cbd0927302f3cf6",
+    "candidate": "624099a5ff2b3f8cbc1aa850a078b4ef2f8c06a3894231efa2932ebc6167c93c",
+    "first_difference": [
+      "n (int) lanes_.size(); } int free_pages() const { return (int) free_pages_.size() + (arena_cap_ - arena_w_); } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return arena_w_; ",
+      "n (int) lanes_.size(); } int free_pages() const { int n = (int) free_pages_.size() + (arena_cap_ - arena_w_); return n; } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return"
+    ]
+  },
+  "moe_mma.cu": {
+    "equal": true,
+    "baseline": "6845ca6a49829856c14fc9c78e8750ff334a0bb883d22b18b70750cac9b0b93d",
+    "candidate": "6845ca6a49829856c14fc9c78e8750ff334a0bb883d22b18b70750cac9b0b93d"
+  },
+  "store.cpp": {
+    "equal": true,
+    "baseline": "9604f6d73217e18ac5477274e7abc4caac8cfccb2fa0e68b5ed544426aee4069",
+    "candidate": "9604f6d73217e18ac5477274e7abc4caac8cfccb2fa0e68b5ed544426aee4069"
+  },
+  "session.cpp": {
+    "equal": false,
+    "baseline": "4212134496965970d8e542a50260335d6de496427c3a5f94ec11601c904baa05",
+    "candidate": "49fb9252b805162908b3f8fcf9da23202522043bc783a2f5eeb9a969733ff158",
+    "first_difference": [
+      "n (int) lanes_.size(); } int free_pages() const { return (int) free_pages_.size() + (arena_cap_ - arena_w_); } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return arena_w_; ",
+      "n (int) lanes_.size(); } int free_pages() const { int n = (int) free_pages_.size() + (arena_cap_ - arena_w_); return n; } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return"
+    ]
+  },
+  "batch.cpp": {
+    "equal": false,
+    "baseline": "35811d8a10adf493fc93daf980206829c680b5cd23027743c54758bfb07f4052",
+    "candidate": "269c8e51b9c303da843c62c3e1cc5966bdf550646acb199e914894413ee8aac7",
+    "first_difference": [
+      "n (int) lanes_.size(); } int free_pages() const { return (int) free_pages_.size() + (arena_cap_ - arena_w_); } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return arena_w_; ",
+      "n (int) lanes_.size(); } int free_pages() const { int n = (int) free_pages_.size() + (arena_cap_ - arena_w_); return n; } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return"
+    ]
+  },
+  "../tools/sfnx.cpp": {
+    "equal": false,
+    "baseline": "414defa4a540dce5babbb7cddcbb81d512d8bb06e5856440441b5cfa190d20b3",
+    "candidate": "a9e7fdafa267f3521b975d4f581060dc5e3dc4b5682e3421fc08bdd18ba601ef",
+    "first_difference": [
+      "n (int) lanes_.size(); } int free_pages() const { return (int) free_pages_.size() + (arena_cap_ - arena_w_); } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return arena_w_; ",
+      "n (int) lanes_.size(); } int free_pages() const { int n = (int) free_pages_.size() + (arena_cap_ - arena_w_); return n; } std::function<void(int lane, int pages)> on_pool_short; int arena_pages() const { return"
+    ]
+  },
+  "kernels.cu:0": {
+    "equal": false,
+    "baseline": "08ba7ed1cf6e6bd197421d0298c5f2c37190c88191f7968737d3d345f6342e70",
+    "candidate": "9d7e48919bfe62eba1abab866b2bf20c3bd27401e7aea71648470b7f5a12a808",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:1": {
+    "equal": false,
+    "baseline": "1e92c99cfb343c7d964379dc671cbe22c1ce64c83cf01c8a96bd05501b7ba0ce",
+    "candidate": "4a18111d56338f6bf7e6de1956f9935b595f06c5a8cb2ede4adaf3e620aff47b",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:2": {
+    "equal": false,
+    "baseline": "5669e5ac6b0a9a87234cca924c787fda57a69075f5e415e6e588f9e40c834000",
+    "candidate": "978aba3d74c08c61b75420ade8a4a6cfd8b360c80a6e3cd7ef38d41873bfa558",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:3": {
+    "equal": false,
+    "baseline": "70f7573bb903350ccdc345a683dcfd6001ea2c441da7072648cb719d06338f9d",
+    "candidate": "3bfed0f7c3b49d9010fe4005bca2a6eff3b3458344ad8932e50d47b462326c44",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:4": {
+    "equal": false,
+    "baseline": "9e67ce7f696e67f65eea0d20ed2cb67f210db734f6b3cf0bd3e01ac6c937ba1b",
+    "candidate": "64b21ef1122d7d36450be7113526f611b7bd285905b79f87414738ce8b95c9e4",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:5": {
+    "equal": false,
+    "baseline": "8f1d4428804e1e88c7a3011037d58aab184b9457e2a90195fd5861e8a1a4e41f",
+    "candidate": "69a3fc529d5de136d285208e7ef859cd1a466bc5c3309735abba96f00a37a111",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:6": {
+    "equal": false,
+    "baseline": "6c7d03d110cd797d93240b663dee38f1fd4b110d667296662808ccf9e497828c",
+    "candidate": "3ffb3dd3d8ca7bfc99a79024762e972cce918fe59e1f6041ae0c0b0003ef8c92",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:7": {
+    "equal": false,
+    "baseline": "5eaf9722bf431a689c6ffabd92e7d3639afa3025ff437830d0d9d527929bf38b",
+    "candidate": "063b8e8ad08ffe78c3c0247b6289686af51ee0ce89349cc93569e45de5e3f573",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  },
+  "kernels.cu:8": {
+    "equal": false,
+    "baseline": "7f16f23887f547d42708d41786b1d21a364a2984ca279db60b2826b5568aea8c",
+    "candidate": "1fe357f93f447ecb85d135443eef3e4480f79df411a149d6a9cf4402bd209913",
+    "first_difference": [
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent, n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec.han",
+      "t[0] = 0; return; } const int s0 = ec.s0[p] + lent; int n = ec.n[p] - lent; for (int j = lane; j < nj; j += 32) if (const int s = ec.slot_of[base + jobs[j].w]; s >= 0) ec.ref[s] = 2; __syncwarp(); int hand = ec"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "gguf.cpp": {
+    "equal": false,
+    "baseline": "aee5646eaeb0d985d41bc31da590c93d5e1a7ae3f1bc58df3d8431a882489aee",
+    "candidate": "ae250c0010b80e3c836fb82b4c504f15ecbfdd94f1ddc31abef15d2dae63f6c3",
+    "first_difference": [
+      "ol mixed = false; for (const auto& kv : tensors_) mixed |= kv.second.type == T_IQ2_S || kv.second.type == T_IQ3_XXS || kv.second.type == T_IQ3_S || kv.second.type == T_Q2_0; iq_experts_ = mixed; if (!mixed) ret",
+      "ol mixed = false; for (const auto& kv : tensors_) { mixed |= kv.second.type == T_IQ2_S || kv.second.type == T_IQ3_XXS || kv.second.type == T_IQ3_S || kv.second.type == T_Q2_0; } iq_experts_ = mixed; if (!mixed)"
+    ]
+  },
+  "model.cpp": {
+    "equal": false,
+    "baseline": "c8899a530f7b889ee7aa714cc55f542fee6a43f5746c46a5709ae828ed2234e9",
+    "candidate": "5e3adb03c1891458c15f0ce6973334397ea942cdba4396567b00a942287d1912",
+    "first_difference": [
+      "supported(const Gguf& g) { const uint32_t ok[] = {T_Q4_K, T_Q5_K, T_Q5_1, T_Q8_0, T_Q4_0, T_IQ4_NL, T_IQ4_XS, T_IQ3_S, T_IQ3_XXS, T_IQ2_S}; for (const auto& kv : g.tensors()) { const std::string& n = kv.first; ",
+      "supported(const Gguf& g) { const uint32_t ok[] = { T_Q4_K, T_Q5_K, T_Q5_1, T_Q8_0, T_Q4_0, T_IQ4_NL, T_IQ4_XS, T_IQ3_S, T_IQ3_XXS, T_IQ2_S}; for (const auto& kv : g.tensors()) { const std::string& n = kv.first;"
+    ]
+  },
+  "engine.cu": {
+    "equal": true,
+    "baseline": "c01c68287ee3f8ad9cc817c267cce2f1881f99e957224f431e12128beed5b468",
+    "candidate": "c01c68287ee3f8ad9cc817c267cce2f1881f99e957224f431e12128beed5b468"
+  },
+  "engine_common.cu": {
+    "equal": true,
+    "baseline": "c59378ce32cfc8a59c5478d5295f7db1058d66e4a496f18e4e1b0391e6b89691",
+    "candidate": "c59378ce32cfc8a59c5478d5295f7db1058d66e4a496f18e4e1b0391e6b89691"
+  },
+  "prefill.cu": {
+    "equal": true,
+    "baseline": "98be884046c2741b84bc57b35cff10d2d52537660a59bb6e5cbd0927302f3cf6",
+    "candidate": "98be884046c2741b84bc57b35cff10d2d52537660a59bb6e5cbd0927302f3cf6"
+  },
+  "moe_mma.cu": {
+    "equal": true,
+    "baseline": "6845ca6a49829856c14fc9c78e8750ff334a0bb883d22b18b70750cac9b0b93d",
+    "candidate": "6845ca6a49829856c14fc9c78e8750ff334a0bb883d22b18b70750cac9b0b93d"
+  },
+  "store.cpp": {
+    "equal": true,
+    "baseline": "9604f6d73217e18ac5477274e7abc4caac8cfccb2fa0e68b5ed544426aee4069",
+    "candidate": "9604f6d73217e18ac5477274e7abc4caac8cfccb2fa0e68b5ed544426aee4069"
+  },
+  "session.cpp": {
+    "equal": true,
+    "baseline": "4212134496965970d8e542a50260335d6de496427c3a5f94ec11601c904baa05",
+    "candidate": "4212134496965970d8e542a50260335d6de496427c3a5f94ec11601c904baa05"
+  },
+  "batch.cpp": {
+    "equal": true,
+    "baseline": "35811d8a10adf493fc93daf980206829c680b5cd23027743c54758bfb07f4052",
+    "candidate": "35811d8a10adf493fc93daf980206829c680b5cd23027743c54758bfb07f4052"
+  },
+  "../tools/sfnx.cpp": {
+    "equal": true,
+    "baseline": "414defa4a540dce5babbb7cddcbb81d512d8bb06e5856440441b5cfa190d20b3",
+    "candidate": "414defa4a540dce5babbb7cddcbb81d512d8bb06e5856440441b5cfa190d20b3"
+  },
+  "kernels.cu:0": {
+    "equal": true,
+    "baseline": "08ba7ed1cf6e6bd197421d0298c5f2c37190c88191f7968737d3d345f6342e70",
+    "candidate": "08ba7ed1cf6e6bd197421d0298c5f2c37190c88191f7968737d3d345f6342e70"
+  },
+  "kernels.cu:1": {
+    "equal": true,
+    "baseline": "1e92c99cfb343c7d964379dc671cbe22c1ce64c83cf01c8a96bd05501b7ba0ce",
+    "candidate": "1e92c99cfb343c7d964379dc671cbe22c1ce64c83cf01c8a96bd05501b7ba0ce"
+  },
+  "kernels.cu:2": {
+    "equal": true,
+    "baseline": "5669e5ac6b0a9a87234cca924c787fda57a69075f5e415e6e588f9e40c834000",
+    "candidate": "5669e5ac6b0a9a87234cca924c787fda57a69075f5e415e6e588f9e40c834000"
+  },
+  "kernels.cu:3": {
+    "equal": true,
+    "baseline": "70f7573bb903350ccdc345a683dcfd6001ea2c441da7072648cb719d06338f9d",
+    "candidate": "70f7573bb903350ccdc345a683dcfd6001ea2c441da7072648cb719d06338f9d"
+  },
+  "kernels.cu:4": {
+    "equal": true,
+    "baseline": "9e67ce7f696e67f65eea0d20ed2cb67f210db734f6b3cf0bd3e01ac6c937ba1b",
+    "candidate": "9e67ce7f696e67f65eea0d20ed2cb67f210db734f6b3cf0bd3e01ac6c937ba1b"
+  },
+  "kernels.cu:5": {
+    "equal": true,
+    "baseline": "8f1d4428804e1e88c7a3011037d58aab184b9457e2a90195fd5861e8a1a4e41f",
+    "candidate": "8f1d4428804e1e88c7a3011037d58aab184b9457e2a90195fd5861e8a1a4e41f"
+  },
+  "kernels.cu:6": {
+    "equal": true,
+    "baseline": "6c7d03d110cd797d93240b663dee38f1fd4b110d667296662808ccf9e497828c",
+    "candidate": "6c7d03d110cd797d93240b663dee38f1fd4b110d667296662808ccf9e497828c"
+  },
+  "kernels.cu:7": {
+    "equal": true,
+    "baseline": "5eaf9722bf431a689c6ffabd92e7d3639afa3025ff437830d0d9d527929bf38b",
+    "candidate": "5eaf9722bf431a689c6ffabd92e7d3639afa3025ff437830d0d9d527929bf38b"
+  },
+  "kernels.cu:8": {
+    "equal": true,
+    "baseline": "7f16f23887f547d42708d41786b1d21a364a2984ca279db60b2826b5568aea8c",
+    "candidate": "7f16f23887f547d42708d41786b1d21a364a2984ca279db60b2826b5568aea8c"
+  }
+}

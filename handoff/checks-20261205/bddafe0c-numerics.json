@@ -1,0 +1,471 @@
+{
+  "split_convert_parallel_test": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/split_convert_parallel_test"
+    ],
+    "device": null,
+    "log": "split_convert_parallel_test.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_qdot_golden": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_qdot_golden",
+      "<test-home>/strata-opt/pr23-validation/formal-validation/git-sources/bddafe0ca74322a36a715360a0df2184b6e34a30/engine/src/split/tools/qdot_golden.txt"
+    ],
+    "device": 0,
+    "log": "gpu0-split_qdot_golden.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_attention": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_attention_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_attention.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_attention-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_attention_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_attention-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_gate_up": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_gate_up_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_gate_up.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_gate_up-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_gate_up_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_gate_up-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_down": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_down_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_down.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_down-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_down_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_down-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_reference": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_reference.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_reference-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_reference-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_tuned": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_tuned.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_tuned-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_tuned-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_reclaim_experts": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/reclaim-unit-bb9fbb1b/test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_reclaim_experts.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_reclaim_experts-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/reclaim-unit-bb9fbb1b/test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_reclaim_experts-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_qdot_golden": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_qdot_golden",
+      "<test-home>/strata-opt/pr23-validation/formal-validation/git-sources/bddafe0ca74322a36a715360a0df2184b6e34a30/engine/src/split/tools/qdot_golden.txt"
+    ],
+    "device": 1,
+    "log": "gpu1-split_qdot_golden.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_attention": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_attention_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_attention.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_attention-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_attention_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_attention-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_gate_up": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_gate_up_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_gate_up.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_gate_up-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_gate_up_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_gate_up-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_down": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_down_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_down.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_down-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_down_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_down-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_dense_reference": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_dense_reference.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_dense_reference-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_dense_reference-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_dense_tuned": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_dense_tuned.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_sm75_dense_tuned-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_sm75_dense_tuned-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_reclaim_experts": {
+    "command": [
+      "<test-home>/strata-opt/pr23-validation/reclaim-unit-bb9fbb1b/test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_reclaim_experts.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu1-split_reclaim_experts-memcheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "memcheck",
+      "--leak-check",
+      "full",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/reclaim-unit-bb9fbb1b/test"
+    ],
+    "device": 1,
+    "log": "gpu1-split_reclaim_experts-memcheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_attention-synccheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "synccheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_attention_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_attention-synccheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_attention-racecheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "racecheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_attention_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_attention-racecheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_gate_up-synccheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "synccheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_gate_up_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_gate_up-synccheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_gate_up-racecheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "racecheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_gate_up_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_gate_up-racecheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_down-synccheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "synccheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_down_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_down-synccheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_down-racecheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "racecheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_down_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_down-racecheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_reference-synccheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "synccheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_reference-synccheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_reference-racecheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "racecheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_reference-racecheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_tuned-synccheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "synccheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_tuned-synccheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  },
+  "gpu0-split_sm75_dense_tuned-racecheck": {
+    "command": [
+      "<test-home>/strata-opt/pr-sm75-top64/sanitizer/usr/local/cuda-13.0/bin/compute-sanitizer",
+      "--tool",
+      "racecheck",
+      "--error-exitcode",
+      "97",
+      "<test-home>/strata-opt/pr23-validation/numeric-bddafe0c/src/split/split_sm75_dense_test"
+    ],
+    "device": 0,
+    "log": "gpu0-split_sm75_dense_tuned-racecheck.log",
+    "exit_code": 0,
+    "status": "Passed"
+  }
+}
