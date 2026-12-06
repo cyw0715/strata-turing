@@ -1,0 +1,51 @@
+{
+  "0-1": {
+    "code_changes": {},
+    "resource_changes": {},
+    "kernel_count": 104
+  },
+  "0-2": {
+    "code_changes": {
+      "_ZN3fnx46_GLOBAL__N__FILEHASH_13_kernels_p3_cu_f4f17ad911_GLOBAL__N_4k_hcILi14ELb0ELb1EEEvNS1_6HcArgsE": {
+        "release": [
+          "48000:779eeaffb8ca41e88f15caab17e6a7a00d8d1524c1db7eacfaf83470fba0c601"
+        ],
+        "candidate": [
+          "48384:81bdcacaf68e8b3bdf00e8284e29ce93842fae74be22f2b1be23d8c5c9be0b61"
+        ]
+      },
+      "_ZN3fnx46_GLOBAL__N__FILEHASH_13_kernels_p3_cu_f4f17ad911_GLOBAL__N_4k_hcILi9ELb0ELb1EEEvNS1_6HcArgsE": {
+        "release": [
+          "44160:24506c10af72c591a080da83b619aac22eacf9e9bb79db3e8490da9ddff3e971"
+        ],
+        "candidate": [
+          "44160:e02ea42f3652c44daa757aa5c7469b65ac68605dabc0f04079811393f42cd42c"
+        ]
+      }
+    },
+    "resource_changes": {},
+    "kernel_count": 104
+  },
+  "1-2": {
+    "code_changes": {
+      "_ZN3fnx46_GLOBAL__N__FILEHASH_13_kernels_p3_cu_f4f17ad911_GLOBAL__N_4k_hcILi14ELb0ELb1EEEvNS1_6HcArgsE": {
+        "release": [
+          "48000:779eeaffb8ca41e88f15caab17e6a7a00d8d1524c1db7eacfaf83470fba0c601"
+        ],
+        "candidate": [
+          "48384:81bdcacaf68e8b3bdf00e8284e29ce93842fae74be22f2b1be23d8c5c9be0b61"
+        ]
+      },
+      "_ZN3fnx46_GLOBAL__N__FILEHASH_13_kernels_p3_cu_f4f17ad911_GLOBAL__N_4k_hcILi9ELb0ELb1EEEvNS1_6HcArgsE": {
+        "release": [
+          "44160:24506c10af72c591a080da83b619aac22eacf9e9bb79db3e8490da9ddff3e971"
+        ],
+        "candidate": [
+          "44160:e02ea42f3652c44daa757aa5c7469b65ac68605dabc0f04079811393f42cd42c"
+        ]
+      }
+    },
+    "resource_changes": {},
+    "kernel_count": 104
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "release": {
+    "binary_sha256": "481141a63b90b09a87b93602390919c4f40dd685dd2004f463a6f00650ed1702",
+    "cases": {
+      "build": {
+        "exit": 0,
+        "log": "release-build-tests.log"
+      },
+      "split_cpu": {
+        "exit": 0,
+        "log": "release-cpu.log"
+      },
+      "qdot_gpu0": {
+        "exit": 0,
+        "log": "release-qdot-0.log",
+        "groups": 176,
+        "mismatches": 0
+      },
+      "qdot_gpu1": {
+        "exit": 0,
+        "log": "release-qdot-1.log",
+        "groups": 176,
+        "mismatches": 0
+      },
+      "xxs_load": {
+        "exit": 1,
+        "log": "release-xxs-load.log",
+        "ready": false,
+        "ggml_unknown_17": true
+      }
+    }
+  },
+  "pr2": {
+    "binary_sha256": "c65328fac9ac7e814c5e8d9970c00fd52b48a14023aff58260c59f356aecdea8",
+    "cases": {
+      "build": {
+        "exit": 0,
+        "log": "pr2-build-tests.log"
+      },
+      "split_cpu": {
+        "exit": 0,
+        "log": "pr2-cpu.log"
+      },
+      "qdot_gpu0": {
+        "exit": 0,
+        "log": "pr2-qdot-0.log",
+        "groups": 176,
+        "mismatches": 0
+      },
+      "qdot_gpu1": {
+        "exit": 0,
+        "log": "pr2-qdot-1.log",
+        "groups": 176,
+        "mismatches": 0
+      },
+      "xxs_load": {
+        "exit": 1,
+        "log": "pr2-xxs-load.log",
+        "ready": false,
+        "ggml_unknown_17": true
+      }
+    }
+  },
+  "pr3": {
+    "binary_sha256": "bbb13e971f08df8c0cba9df87b212efc79eb047c17d9980311dc26a830309a74",
+    "cases": {
+      "build": {
+        "exit": 0,
+        "log": "pr3-build-tests.log"
+      },
+      "split_cpu": {
+        "exit": 0,
+        "log": "pr3-cpu.log"
+      },
+      "qdot_gpu0": {
+        "exit": 0,
+        "log": "pr3-qdot-0.log",
+        "groups": 176,
+        "mismatches": 0
+      },
+      "qdot_gpu1": {
+        "exit": 0,
+        "log": "pr3-qdot-1.log",
+        "groups": 176,
+        "mismatches": 0
+      },
+      "xxs_load": {
+        "exit": 1,
+        "log": "pr3-xxs-load.log",
+        "ready": false,
+        "ggml_unknown_17": true
+      }
+    }
+  }
+}
