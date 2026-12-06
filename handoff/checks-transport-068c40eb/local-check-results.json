@@ -1,0 +1,210 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "check": "preprocess-reference-gguf",
+      "exit_code": 0,
+      "seconds": 0.272
+    },
+    {
+      "check": "preprocess-candidate-gguf",
+      "exit_code": 0,
+      "seconds": 0.164
+    },
+    {
+      "check": "preprocess-reference-model",
+      "exit_code": 0,
+      "seconds": 0.164
+    },
+    {
+      "check": "preprocess-candidate-model",
+      "exit_code": 0,
+      "seconds": 0.164
+    },
+    {
+      "check": "preprocess-reference-engine",
+      "exit_code": 0,
+      "seconds": 0.214
+    },
+    {
+      "check": "preprocess-candidate-engine",
+      "exit_code": 0,
+      "seconds": 0.214
+    },
+    {
+      "check": "preprocess-reference-engine_common",
+      "exit_code": 0,
+      "seconds": 0.164
+    },
+    {
+      "check": "preprocess-candidate-engine_common",
+      "exit_code": 0,
+      "seconds": 0.164
+    },
+    {
+      "check": "preprocess-reference-prefill",
+      "exit_code": 0,
+      "seconds": 0.264
+    },
+    {
+      "check": "preprocess-candidate-prefill",
+      "exit_code": 0,
+      "seconds": 0.314
+    },
+    {
+      "check": "preprocess-reference-moe_mma",
+      "exit_code": 0,
+      "seconds": 0.264
+    },
+    {
+      "check": "preprocess-candidate-moe_mma",
+      "exit_code": 0,
+      "seconds": 0.264
+    },
+    {
+      "check": "preprocess-reference-sfnx",
+      "exit_code": 0,
+      "seconds": 0.164
+    },
+    {
+      "check": "preprocess-candidate-sfnx",
+      "exit_code": 0,
+      "seconds": 0.214
+    },
+    {
+      "check": "configure-on",
+      "exit_code": 0,
+      "seconds": 2.07
+    },
+    {
+      "check": "build-on",
+      "exit_code": 0,
+      "seconds": 9.281
+    },
+    {
+      "check": "ctest-on",
+      "exit_code": 0,
+      "seconds": 15.843
+    },
+    {
+      "check": "split-python",
+      "exit_code": 0,
+      "seconds": 0.364
+    },
+    {
+      "check": "nccl-selftest",
+      "exit_code": 0,
+      "seconds": 1.366
+    },
+    {
+      "check": "sanitizer-memcheck",
+      "exit_code": 0,
+      "seconds": 3.629
+    },
+    {
+      "check": "sanitizer-racecheck",
+      "exit_code": 0,
+      "seconds": 10.249
+    },
+    {
+      "check": "sanitizer-synccheck",
+      "exit_code": 0,
+      "seconds": 4.023
+    },
+    {
+      "check": "configure-off",
+      "exit_code": 0,
+      "seconds": 2.321
+    },
+    {
+      "check": "build-off",
+      "exit_code": 0,
+      "seconds": 9.193
+    },
+    {
+      "check": "ctest-off",
+      "exit_code": 0,
+      "seconds": 1.316
+    },
+    {
+      "check": "nccl-memcheck-control",
+      "exit_code": 1,
+      "seconds": 3.972
+    }
+  ],
+  "source_sha256": {
+    "docs/SPLIT_CUDA_PEER.md": "38321ae99a47d83be93ec91139b7f927da1e4ce7409fc58d77069383823a060e",
+    "docs/SPLIT_ENGINE.md": "0047cbb1010897c7d93481d2091543d4217927ee48b41eab7b8790b48649f348",
+    "engine/src/split/CMakeLists.txt": "146966373ad7c7410002635ae87dac3c4bd88db920cccb8d3a860d267efb38ed",
+    "engine/src/split/src/cuda/nccl.h": "7955d8b37cead1eaaaff46dbb59967c89c57e821ef391feef6ced718e9541f48",
+    "engine/src/split/src/cuda/peer.h": "bbda77899cd4be7ea6578e75da0b0671de8d70f49601ff96be998c7589f8ad6b",
+    "engine/src/split/src/engine.cu": "7307499c13d9dc598c5ece9436ff6b66c751db3648ac2d215ba4feac65edd074",
+    "engine/src/split/src/pf_common.cuh": "95c9de24e87d10f9d3f87ff01a3e68944c9e0c36a800e458beeea997f12bada5",
+    "engine/src/split/src/prefill.cu": "68d1a539ebabdfcb9d9a4db6fee7613438dfc1e2536c35259b46c7f5ed74b8b6",
+    "engine/src/split/tools/cuda_nccl_fault.cpp": "4c9bc3f0511f03eb96f311281cdee1a09c25a77f77c77ded5c64a23ab0ced6fd",
+    "engine/src/split/tools/cuda_nccl_test.py": "34f016096bfd5d60a48693045da6c5c2ededce605903962d83b0f1430dfee7cb",
+    "engine/src/split/tools/cuda_peer_test.cu": "30b9b577ac3464d0a7e32ecdaee39356fdbf4e4536704a3fa99071f3c7ee0dce",
+    "terminal/strata_control/split_engine.py": "0e78adef0610ef37d9ac94a92696f6de00845fe749a4df52c6be45dc05875020",
+    "terminal/tests/split/test_split_engine.py": "4e7193858607f88f8d404832eb3aed1e24fbde975f9b6dee4e01555310ef81c9"
+  },
+  "parent": "c234774038d1c9249cb33637d27b895d47b39786",
+  "production_changed": false,
+  "hip_build": "separate check with installed SDK",
+  "model_throughput": "not run",
+  "default_preprocessing": [
+    {
+      "translation_unit": "gguf.cpp",
+      "token_stream_equal": true
+    },
+    {
+      "translation_unit": "model.cpp",
+      "token_stream_equal": true
+    },
+    {
+      "translation_unit": "engine.cu",
+      "token_stream_equal": true
+    },
+    {
+      "translation_unit": "engine_common.cu",
+      "token_stream_equal": true
+    },
+    {
+      "translation_unit": "prefill.cu",
+      "token_stream_equal": true
+    },
+    {
+      "translation_unit": "moe_mma.cu",
+      "token_stream_equal": true
+    },
+    {
+      "translation_unit": "../tools/sfnx.cpp",
+      "token_stream_equal": true
+    }
+  ],
+  "revision": "068c40ebf136aad107983bbf50d866865b6a0d0f",
+  "sanitizer_settings": {
+    "CUDA_MODULE_LOADING": "EAGER",
+    "test_args": [
+      "--sanitizer"
+    ],
+    "excluded": "already-enabled probe deliberately returns handled CUDA error 704; covered by CTest"
+  },
+  "sanitizers": {
+    "memcheck": [
+      "========= LEAK SUMMARY: 0 bytes leaked in 0 allocations",
+      "========= ERROR SUMMARY: 0 errors"
+    ],
+    "racecheck": [
+      "========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)"
+    ],
+    "synccheck": [
+      "========= ERROR SUMMARY: 0 errors"
+    ]
+  },
+  "default_no_peer_symbols": true,
+  "binary_sha256": {
+    "on": "1920ccbf284842137c84b58a6f91563c2779fa909ac5ea548342781f523678c6",
+    "off": "3407cfd9ffde6b559c52c1d014573683e541db370947e712f0c0bbd53f4eb9ce"
+  },
+  "nccl_memcheck": {}
+}

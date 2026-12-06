@@ -1,0 +1,26 @@
+{
+  "revision": "068c40ebf136aad107983bbf50d866865b6a0d0f",
+  "fixture_sha256": "4061cf76a7cc5666bd49de56dbaf057030d28272cfb2ea22366e31c608437acf",
+  "runs": [
+    {
+      "mode": "control",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "mode": "missing-rank",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "mode": "rank-error",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "mode": "control",
+      "exit": 0,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+========= COMPUTE-SANITIZER
+PASS directed store/read/flag probes: all 2 directed pairs: 4 MiB stored, compared in full on both sides, flag round trip at most 9.2 us
+FAIL unexpected NCCL result: NCCL asynchronous error: unhandled cuda error (run with NCCL_DEBUG=INFO for details)
+========= Target application returned an error
+========= LEAK SUMMARY: 0 bytes leaked in 0 allocations
+========= ERROR SUMMARY: 0 errors

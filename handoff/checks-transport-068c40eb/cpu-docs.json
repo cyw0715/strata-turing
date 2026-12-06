@@ -1,0 +1,29 @@
+[
+  {
+    "step": "cmake-cpu",
+    "status": "passed",
+    "passed": 173,
+    "failed": 0,
+    "skipped": 4,
+    "seconds": 8.9,
+    "reason": "strata tests: ON - cpu (gpu tests not registered: neither STRATA_ENABLE_CUDA nor STRATA_ENABLE_HIP is on) (native-expert tests not registered: STRATA_NATIVE_EXPERTS=OFF)",
+    "failures": [],
+    "skips": {
+      "SKIP_RETURN_CODE=77": 2,
+      "SKIP_REGULAR_EXPRESSION_MATCHED": 2
+    },
+    "log": "<test-home>/strata-opt/pr-sm75-transport-20261127/cpu-check/cmake-cpu.log"
+  },
+  {
+    "step": "docs",
+    "status": "passed",
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 2.1,
+    "reason": "",
+    "failures": [],
+    "skips": {},
+    "log": "<test-home>/strata-opt/pr-sm75-transport-20261127/cpu-check/docs.log"
+  }
+]
